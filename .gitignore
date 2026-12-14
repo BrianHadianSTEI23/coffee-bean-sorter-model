@@ -1,4 +1,10 @@
 .venv/
+__pycache__/
+green_beans/outputs/
+green_beans/data/cache/
+green_beans/archives/
 
 *.zip
 *.pth
+*.mp4
+*.prev_stage2_backup
